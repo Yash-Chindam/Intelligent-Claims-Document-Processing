@@ -1,0 +1,27 @@
+
+FIRST NOTICE OF LOSS
+
+Policy Number: CPP-2024-12345
+Insured Name: ABC Manufacturing Inc.
+Contact: (555) 123-4567, claims@abcmfg.com
+
+Date of Loss: January 15, 2024
+Time of Loss: 2:30 AM
+Location: 1234 Industrial Blvd, Suite 100, Houston, TX 77001
+
+LOSS DESCRIPTION:
+A burst pipe in the main warehouse caused significant water damage to the southern 
+section of the building. The incident was discovered by the night security guard 
+at approximately 2:30 AM. Emergency services were not called, but a plumber was 
+contacted immediately.
+
+Cause of Loss: Water Damage - Burst Pipe
+Estimated Damage: $150,000
+
+Reported By: John Smith, Facilities Manager
+Report Date: January 15, 2024
+
+Supporting documentation to follow:
+- Photos of damage
+- Plumber's assessment
+- Inventory of damaged equipment

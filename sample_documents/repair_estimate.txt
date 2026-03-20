@@ -1,0 +1,28 @@
+
+REPAIR ESTIMATE
+
+From: BuildRight Contractors LLC
+License #: TX-CON-123456
+Phone: (555) 987-6543
+
+To: ABC Manufacturing Inc.
+Property: 1234 Industrial Blvd, Houston, TX
+
+Date: January 18, 2024
+
+SCOPE OF WORK: Water damage restoration and repairs
+
+LINE ITEMS:
+1. Water extraction and drying    Labor    $8,500
+2. Flooring removal               Labor    $3,500
+3. New flooring materials         Material $28,000
+4. Flooring installation          Labor    $13,000
+5. Drywall replacement           Material  $8,000
+6. Drywall installation          Labor    $12,000
+7. Painting                      Labor     $5,000
+
+Subtotal: $78,000
+Tax (8.25%): $6,435
+TOTAL: $84,435
+
+Estimate valid for 30 days.
